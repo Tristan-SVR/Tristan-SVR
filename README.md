@@ -1,15 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:2563EB,100:06B6D4&height=190&section=header&text=Tristan%20Savreux&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=%C3%89tudiant%20en%20R%C3%A9seaux%20%26%20T%C3%A9l%C3%A9communications&descAlignY=60&descSize=16" width="100%" alt="Bannière Tristan Savreux" />
+# Tristan Savreux
 
-<a href="https://github.com/TON_PSEUDO">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Bienvenue+sur+mon+profil+GitHub+!;%C3%89tudiant+en+BUT+R%C3%A9seaux+%26+T%C3%A9l%C3%A9communications;Passionn%C3%A9+par+les+r%C3%A9seaux+et+la+tech" alt="Texte animé" />
-</a>
+**Étudiant en BUT Réseaux & Télécommunications à l'IUT d'Auxerre**
 
-<br/><br/>
-
-![GitHub followers](https://img.shields.io/github/followers/TON_PSEUDO?style=for-the-badge&logo=github&color=2563eb)
-![Profile views](https://komarev.com/ghpvc/?username=TON_PSEUDO&style=for-the-badge&color=0891b2)
+![GitHub followers](https://img.shields.io/github/followers/Tristan-SVR?style=for-the-badge&logo=github&color=2563eb)
+![GitHub Repo stars](https://img.shields.io/github/stars/Tristan-SVR?style=for-the-badge&color=0891b2)
 
 </div>
 
@@ -39,9 +35,9 @@ Je construis progressivement mes compétences à travers mes cours, mes travaux 
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Cisco-049FD9?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco" />
-<img src="https://img.shields.io/badge/Networking-2563EB?style=for-the-badge&logo=cisco&logoColor=white" alt="Networking" />
-<img src="https://img.shields.io/badge/TCP%2FIP-0F766E?style=for-the-badge&logo=internetarchive&logoColor=white" alt="TCP/IP" />
+![Cisco](https://img.shields.io/badge/Cisco-049FD9?style=for-the-badge&logo=cisco&logoColor=white)
+![Networking](https://img.shields.io/badge/Networking-2563EB?style=for-the-badge&logo=cisco&logoColor=white)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-0F766E?style=for-the-badge&logo=internetarchive&logoColor=white)
 
 </div>
 
@@ -60,29 +56,12 @@ Tu trouveras ici des projets et exercices réalisés dans le cadre de ma formati
 
 ---
 
-## 📈 Statistiques GitHub
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=TON_PSEUDO&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="Statistiques GitHub" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TON_PSEUDO&layout=compact&hide_border=true&theme=tokyonight" alt="Langages les plus utilisés" />
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=TON_PSEUDO&theme=tokyonight&hide_border=true" alt="Série de contributions GitHub" />
-
-</div>
-
----
-
 <div align="center">
 
 ### 📬 Me retrouver
 
-[![GitHub](https://img.shields.io/badge/GitHub-Mon%20profil-181717?style=for-the-badge&logo=github)](https://github.com/TON_PSEUDO)
+[![GitHub](https://img.shields.io/badge/GitHub-Tristan--SVR-181717?style=for-the-badge&logo=github)](https://github.com/Tristan-SVR)
 
 *Merci d'avoir visité mon profil !* ✨
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:2563EB,100:111827&height=100&section=footer" width="100%" alt="Pied de page" />
 
 </div>
